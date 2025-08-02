@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+}
+.nav{
+    display: flex;
+    gap: 10vh;
+    background-color: #5bc0be;;
+    /* background-image: linear-gradient(rgb(139, 139, 238), rgb(67, 67, 133)); */
+    padding:1vh;
+    position: sticky;
+    top: 0;
+}
+
+.logo{
+    padding-left: 1.5vh;
+}
+.name a{
+    color:#ffffff;
+    text-decoration: none;
+    font-size: larger;
+}
+.ul{
+    display: flex;
+    gap: 5vh;
+    list-style-type: none;
+    padding-left: 85vh;
+}
+.ul a{  
+    font-size: large;
+    text-decoration: none;
+    color: #f9fafd;   
+}
+.h{
+    color: rgb(255, 255, 255);
+    text-shadow: 2px 1px;;
+    font-size: xx-large;
+}
+.nav .fa-solid{
+    color: #0b132b;
+    font-size: 1.5em;
+    display: none;
+}
+
+/*Intro Section*/
+.intro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: #0b132b; */
+    /* background-image: linear-gradient(to right, rgb(103, 94, 141),rgb(83, 83, 194), rgb(112, 112, 255)); */
+    background-image: linear-gradient(to right, #0b132b,rgb(39, 39, 75), rgb(15, 15, 63));
+    padding-top: 3vh;
+    padding-bottom: 3vh;
+    margin-top: 1.5vh;
+    margin-bottom: 1.5vh;
+}
+.fpara{
+    color: azure;
+    font-size: larger;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    padding: 1vh;
+}
+
+.profile img {
+    height: 250px;
+    border-radius: 100%;
+    border: solid;
+    border-color: rgb(41, 0, 207);
+}
+
+.btn {
+    background-color: rgb(255, 0, 0);
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.btn a{
+    color: white;
+    text-decoration: none;
+}
+.btn:hover {
+    background-color: rgb(180, 11, 11);
+    color: rgb(255, 255, 255);
+    transform: scale(1.1);
+}
+.about{
+    text-align: center;
+    font-size: large;
+    background-color: #1c2541;
+    /* background-image: linear-gradient(rgb(113, 110, 255), rgb(7, 44, 95)); */;
+    margin-bottom: 1.5vh;
+}
+.f_about{
+    border: none;
+    background-color: #3a506b;
+    /* background-image: linear-gradient(rgb(123, 131, 255), rgb(66, 86, 196), rgb(3, 98, 187)); */
+    border-radius: 5px;
+    width: 60%;
+    display: inline-block;
+}
+.cv button{
+    background-color: rgb(93, 123, 255);
+    color:rgb(255, 255, 255);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+}
+.cv button:hover {
+    background-color: rgb(0, 162, 255);
+    color: rgb(255, 255, 255);
+    transform: scale(1.1);
+}
+
+.sec{
+    color: rgb(255, 255, 255);
+}
+.edu{
+    text-align: center;
+    background-color: #1c2541;
+    /* background-image: linear-gradient(rgb(31, 101, 231), rgb(55, 32, 75)); */
+    margin-bottom: 1.5vh;
+}
+#ed{
+    width: 60%;
+    display: inline-block;
+    border-color: rgb(227, 213, 245);
+    border-radius: 2.5%;
+}
+#ed legend{
+    text-align: left;
+}
+#ed legend button{
+    background-color: rgb(181, 182, 255);
+    border-radius: 5px;
+    width: 100%;
+    height: 4vh;
+    border: none;
+}
+#ed legend button:hover {
+    background-color: rgb(0, 153, 255);
+    color: rgb(255, 255, 255);
+    transform: scale(1.1);
+    border: none;
+}
+.skill{
+    background-color: #1c2541;
+    /* background-image: linear-gradient(rgb(21, 107, 236), rgb(46, 28, 71)); */
+    text-align: center;
+    margin-bottom: 1.5vh;
+}
+
+.sk li{
+    color: aqua;
+    font-size: larger;
+    list-style-type: none;
+    padding-right: vh;
+    padding: 1vh;
+    display: inline-block;
+}
+.s_btn{
+    background-color: rgb(1, 151, 221);
+    color:rgb(255, 255, 255);
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.s_btn:hover {
+    background-color: rgb(112, 196, 252);
+    color: rgb(3, 60, 100);
+    font-weight: 600;
+    transform: scale(1.1);
+}
+
+.para {
+    color: #6fffe9;
+    font-size: larger;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    padding: 1vh;
+}
+
+.contact{
+    text-align: center;
+    background-color: #1c2541;
+    /* background-image: linear-gradient(rgb(49, 104, 221), rgb(21, 37, 59)); */
+    margin-bottom: 1.5vh;
+}
+.contact ul{
+    list-style-type: none;
+    font-size: larger;
+    color: aqua;
+}
+.cnt li{
+    padding: 1vh;
+}
+.cnt li a{
+    text-decoration: none;
+   color:#e2ffff;
+}
+.cnt .icon{
+    font-size: 0.9em;
+    border: solid;
+    border-width: 1.4px;
+    border-radius: 100%;
+    width: 20px;
+    display: inline-block;
+}
+.fcontact{
+    border:none;
+    background-image: linear-gradient(rgb(130, 148, 250), rgb(3, 98, 187));
+    border-radius: 5px;
+    width: 50%;
+    display: inline-block;
+}
+.half{
+    width: 23%;
+    display: inline-block;
+}
+.footer{
+    text-align: center;
+    background-color: #5bc0be;
+    color: #0b132b;
+    height: 5vh;
+    padding-top: 2vh;
+}
+
+@media screen and (max-width: 768px) {
+    .nav ul{
+       display:none;
+    }
+    .nav .fa-solid{
+        display: flex;
+        padding-left: 33.2vh;
+    }
+}
